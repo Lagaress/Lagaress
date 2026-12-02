@@ -45,12 +45,12 @@ I'm in love with communication and technology.
 
 ## 💻 Youtube 
 <!-- YOUTUBE:START -->
-### [Dame 7 Minutos y PROGRAMAR Volverá a Ser TU ADICCIÓN](https://www.youtube.com/watch?v=7nG3oxlz3Aw)
-[![Dame 7 Minutos y PROGRAMAR Volverá a Ser TU ADICCIÓN](https://i.ytimg.com/vi/7nG3oxlz3Aw/hqdefault.jpg)](https://www.youtube.com/watch?v=7nG3oxlz3Aw)
-### [Así Maté Mi Aplicación Sin Darme Cuenta](https://www.youtube.com/watch?v=mthH_B4Ka5w)
-[![Así Maté Mi Aplicación Sin Darme Cuenta](https://i.ytimg.com/vi/mthH_B4Ka5w/hqdefault.jpg)](https://www.youtube.com/watch?v=mthH_B4Ka5w)
-### [Dame 13 Minutos y Te Doy +1.000 Horas de Claude Code](https://www.youtube.com/watch?v=a1112ddCGz0)
-[![Dame 13 Minutos y Te Doy +1.000 Horas de Claude Code](https://i.ytimg.com/vi/a1112ddCGz0/hqdefault.jpg)](https://www.youtube.com/watch?v=a1112ddCGz0)
+### [Los Programadores Están MEJOR de lo que Crees](https://www.youtube.com/watch?v=qa_EybM7row)
+[![Los Programadores Están MEJOR de lo que Crees](https://i.ytimg.com/vi/qa_EybM7row/hqdefault.jpg)](https://www.youtube.com/watch?v=qa_EybM7row)
+### [Así Trabajan los Ingenieros que Crearon Claude Code](https://www.youtube.com/watch?v=ZazdeieY0Vo)
+[![Así Trabajan los Ingenieros que Crearon Claude Code](https://i.ytimg.com/vi/ZazdeieY0Vo/hqdefault.jpg)](https://www.youtube.com/watch?v=ZazdeieY0Vo)
+### [Qué aprendería en lugar de programar en 2027](https://www.youtube.com/watch?v=gspD6eMg080)
+[![Qué aprendería en lugar de programar en 2027](https://i.ytimg.com/vi/gspD6eMg080/hqdefault.jpg)](https://www.youtube.com/watch?v=gspD6eMg080)
 <!-- YOUTUBE:END -->
 ## 📝 Medium 
 * [Want to become a better Developer? This is my plan to achieve it](https://medium.com/codex/want-to-become-a-better-developer-this-is-my-plan-to-achieve-it-1ec318f5200d)
