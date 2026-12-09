@@ -45,12 +45,12 @@ I'm in love with communication and technology.
 
 ## 💻 Youtube 
 <!-- YOUTUBE:START -->
-### [Los Programadores Están MEJOR de lo que Crees](https://www.youtube.com/watch?v=qa_EybM7row)
-[![Los Programadores Están MEJOR de lo que Crees](https://i.ytimg.com/vi/qa_EybM7row/hqdefault.jpg)](https://www.youtube.com/watch?v=qa_EybM7row)
-### [Así Trabajan los Ingenieros que Crearon Claude Code](https://www.youtube.com/watch?v=ZazdeieY0Vo)
-[![Así Trabajan los Ingenieros que Crearon Claude Code](https://i.ytimg.com/vi/ZazdeieY0Vo/hqdefault.jpg)](https://www.youtube.com/watch?v=ZazdeieY0Vo)
-### [Qué aprendería en lugar de programar en 2027](https://www.youtube.com/watch?v=gspD6eMg080)
-[![Qué aprendería en lugar de programar en 2027](https://i.ytimg.com/vi/gspD6eMg080/hqdefault.jpg)](https://www.youtube.com/watch?v=gspD6eMg080)
+### [Ingeniera de SpaceX: La IA Ya No Se Usa Así](https://www.youtube.com/watch?v=TiPlBhfr2g8)
+[![Ingeniera de SpaceX: La IA Ya No Se Usa Así](https://i.ytimg.com/vi/TiPlBhfr2g8/hqdefault.jpg)](https://www.youtube.com/watch?v=TiPlBhfr2g8)
+### [¿Vale la Pena Aprender a Programar en 2027?](https://www.youtube.com/watch?v=Bicvc1cWDz0)
+[![¿Vale la Pena Aprender a Programar en 2027?](https://i.ytimg.com/vi/Bicvc1cWDz0/hqdefault.jpg)](https://www.youtube.com/watch?v=Bicvc1cWDz0)
+### [La Habilidad #1 Para Sobrevivir en la Era de la IA](https://www.youtube.com/watch?v=l7hR35B3UVY)
+[![La Habilidad #1 Para Sobrevivir en la Era de la IA](https://i.ytimg.com/vi/l7hR35B3UVY/hqdefault.jpg)](https://www.youtube.com/watch?v=l7hR35B3UVY)
 <!-- YOUTUBE:END -->
 ## 📝 Medium 
 * [Want to become a better Developer? This is my plan to achieve it](https://medium.com/codex/want-to-become-a-better-developer-this-is-my-plan-to-achieve-it-1ec318f5200d)
